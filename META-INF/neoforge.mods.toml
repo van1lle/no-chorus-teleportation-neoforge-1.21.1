@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+    modId="nochorus"
+    version="1.0.0"
+    displayName="No Chorus Teleport"
+    description='''
+        Disables the teleportation effect of chorus fruit.
+        Players still get the hunger/saturation benefit, but won't be teleported.
+    '''
+
+[[dependencies.nochorus]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.nochorus]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

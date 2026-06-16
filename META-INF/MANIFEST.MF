@@ -1,0 +1,6 @@
+Manifest-Version: 1.0
+Specification-Title: nochorus
+Specification-Version: 1
+Implementation-Title: nochorus
+Implementation-Version: 1.0.0
+
